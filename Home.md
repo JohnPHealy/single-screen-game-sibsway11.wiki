@@ -13,3 +13,7 @@ Feautures:
 - the decorations such as the crates, flowers and shrooms make up the game and suits the game very well.
 - the game has a nice cartoon style that looks simple.
 - the game movements are smooth and I think the game is straightforward and simple that its not too complicated to get used to the game play.
+
+Assets I used:
+https://assetstore.unity.com/packages/2d/environments/free-platform-game-assets-85838
+https://assetstore.unity.com/packages/2d/characters/sunny-land-103349
