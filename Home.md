@@ -18,16 +18,16 @@ Issues:
 - I had some issues with making my player jump and this was due to having the ground layer set to the wrong layer.
 -  Some errors in my scripts, so I had to go over them a few times.
 -  After I built my level, I realized there were some border lines on my tiles, so I had to rebuild most of my level. 
+- I also had issues with making my player collect the coins, this was due to some errors in my coin script and missing a few steps.
+- My camera was only showing a small part of my level. I added a camera script and changed the size of my camera so the player can see the whole level.
 
 
 Play testing:
-A few of my classmates have played my game and I received some feedbacks:
--	The game has a nice cartoon style.
--	Props (coins, fruits, flowers, and shrooms) suit the game very well.
--	The player not jumping on some platforms was an issue in the game.
-
-
-
+A few of my classmates have played my game and I received some feed backs:
+-The game has a nice cartoon style.
+- Props (coins, fruits, flowers, and shrooms) suit the game very well.
+-The player not jumping on some platforms was an issue in the game.
+-Make the camera follow the player.     
 
 
 Features:
@@ -39,4 +39,5 @@ Features:
 Assets I used:
 https://assetstore.unity.com/packages/2d/environments/free-platform-game-assets-85838
 https://assetstore.unity.com/packages/2d/characters/sunny-land-103349
+https://assetstore.unity.com/packages/2d/characters/pixel-adventure-1-155360
 
